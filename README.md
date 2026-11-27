@@ -4,7 +4,7 @@ Thermodynamic calculations for multiplex PCR primer design.
 
 Supporting script for
 
-> Kalendar R., Kairov U. **A Practical Guide to Thermodynamically Grounded Primer Design for Multiplex and Ultra-Multiplex PCR.** *ACS Measurement Science Au* (2026), 6(6): 6c00293. DOI:10.1021/acsmeasuresciau.6c00293 
+> Kalendar R., Kairov U. **A Practical Guide to Thermodynamically Grounded Primer Design for Multiplex and Ultra-Multiplex PCR.** *ACS Measurement Science Au* (2026), 6(6): 6c00293. [10.1021/acsmeasuresciau.6c00293](https://www.scopus.com/sourceid/21101128145))
 
 `SI_thermo_calculations.py` reproduces every calculated value in Supporting Information Tables S1–S6 of the paper and the worked examples in its main text. It needs only the Python standard library.
 
